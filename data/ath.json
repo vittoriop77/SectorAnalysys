@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-26T16:57:47.353Z",
+ "generated": "2026-12-29T04:24:18.650Z",
  "method": "Riferimento: massimo di chiusura degli ultimi 3 anni (dalla stessa data di 3 anni prima dell'ultima seduta), dalla serie di Yahoo, solo prezzo, nella valuta di quotazione; distanza = ultima chiusura / massimo − 1; giorni di calendario dal massimo all'ultima seduta; calo massimo = minimo di chiusura dopo il massimo (non calcolato se una chiusura è ≤ 0); ath = massimo di chiusura dall'inizio della serie.",
- "asOf": "2026-12-25",
+ "asOf": "2026-12-28",
  "missing": [],
  "markets": [
   {
@@ -12,23 +12,23 @@
    "note": "Quotato 7 giorni su 7: chiusura del giorno UTC (Yahoo), solo giorni già chiusi.",
    "stats": {
     "start": "2014-09-17",
-    "from": "2023-12-25",
-    "last": 49856.1289,
-    "lastDate": "2026-12-25",
+    "from": "2023-12-27",
+    "last": 49236.9883,
+    "lastDate": "2026-12-27",
     "ref": 124752.5313,
     "refDate": "2025-10-06",
-    "distPct": -60.04,
-    "days": 445,
+    "distPct": -60.53,
+    "days": 447,
     "cycleLow": 43018.3359,
     "cycleLowDate": "2026-12-05",
     "cycleLowPct": -65.52,
-    "fromLowPct": 15.9,
+    "fromLowPct": 14.46,
     "belowZero": null,
     "intradayRef": 126198.0703,
     "intradayRefDate": "2025-10-06",
     "ath": 124752.5313,
     "athDate": "2025-10-06",
-    "athDistPct": -60.04
+    "athDistPct": -60.53
    }
   },
   {
@@ -146,23 +146,23 @@
    "kind": "indice, solo prezzo",
    "stats": {
     "start": "1985-10-01",
-    "from": "2023-12-24",
-    "last": 28003.5098,
-    "lastDate": "2026-12-24",
+    "from": "2023-12-28",
+    "last": 27924.6348,
+    "lastDate": "2026-12-28",
     "ref": 31224.4707,
     "refDate": "2026-10-06",
-    "distPct": -10.32,
-    "days": 79,
+    "distPct": -10.57,
+    "days": 83,
     "cycleLow": 25028.9805,
     "cycleLowDate": "2026-11-20",
     "cycleLowPct": -19.84,
-    "fromLowPct": 11.88,
+    "fromLowPct": 11.57,
     "belowZero": null,
     "intradayRef": 31361.3691,
     "intradayRefDate": "2026-10-06",
     "ath": 31224.4707,
     "athDate": "2026-10-06",
-    "athDistPct": -10.32
+    "athDistPct": -10.57
    }
   },
   {
@@ -172,23 +172,23 @@
    "kind": "indice, solo prezzo",
    "stats": {
     "start": "1927-12-30",
-    "from": "2023-12-24",
-    "last": 7430.9302,
-    "lastDate": "2026-12-24",
+    "from": "2023-12-28",
+    "last": 7418.9702,
+    "lastDate": "2026-12-28",
     "ref": 7818.9302,
     "refDate": "2026-10-06",
-    "distPct": -4.96,
-    "days": 79,
+    "distPct": -5.12,
+    "days": 83,
     "cycleLow": 6893.46,
     "cycleLowDate": "2026-12-15",
     "cycleLowPct": -11.84,
-    "fromLowPct": 7.8,
+    "fromLowPct": 7.62,
     "belowZero": null,
     "intradayRef": 7844.52,
     "intradayRefDate": "2026-10-06",
     "ath": 7818.9302,
     "athDate": "2026-10-06",
-    "athDistPct": -4.96
+    "athDistPct": -5.12
    }
   },
   {
@@ -199,23 +199,23 @@
    "note": "ETF iShares dei semiconduttori, senza i dividendi (la differenza è minima).",
    "stats": {
     "start": "2001-07-13",
-    "from": "2023-12-24",
-    "last": 141.76,
-    "lastDate": "2026-12-24",
+    "from": "2023-12-28",
+    "last": 142.61,
+    "lastDate": "2026-12-28",
     "ref": 218.3367,
     "refDate": "2026-06-22",
-    "distPct": -35.07,
-    "days": 185,
+    "distPct": -34.68,
+    "days": 189,
     "cycleLow": 123.4,
     "cycleLowDate": "2026-11-20",
     "cycleLowPct": -43.48,
-    "fromLowPct": 14.88,
+    "fromLowPct": 15.57,
     "belowZero": null,
     "intradayRef": 218.65,
     "intradayRefDate": "2026-06-22",
     "ath": 218.3367,
     "athDate": "2026-06-22",
-    "athDistPct": -35.07
+    "athDistPct": -34.68
    }
   },
   {
@@ -226,23 +226,23 @@
    "note": "Indice KOSPI intero, in won: per chi investe in euro o in dollari il calo è diverso (conta anche il cambio). Le feste coreane possono fermarlo fino a 11 giorni.",
    "stats": {
     "start": "1996-12-11",
-    "from": "2023-12-24",
-    "last": 5246.4302,
-    "lastDate": "2026-12-24",
+    "from": "2023-12-28",
+    "last": 5139.0898,
+    "lastDate": "2026-12-28",
     "ref": 9114.5498,
     "refDate": "2026-06-22",
-    "distPct": -42.44,
-    "days": 185,
+    "distPct": -43.62,
+    "days": 189,
     "cycleLow": 4697.5098,
     "cycleLowDate": "2026-11-25",
     "cycleLowPct": -48.46,
-    "fromLowPct": 11.69,
+    "fromLowPct": 9.4,
     "belowZero": null,
     "intradayRef": 9385.5898,
     "intradayRefDate": "2026-06-19",
     "ath": 9114.5498,
     "athDate": "2026-06-22",
-    "athDistPct": -42.44
+    "athDistPct": -43.62
    }
   }
  ]
